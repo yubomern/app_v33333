@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetfoodTN - Mon Panier</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+        }
+
+        body {
+            background-color: #f9fafb;
+        }
+
+        /* Barre de navigation */
+        .navbar {
+            background-color: white;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid #e5e7eb;
+            padding: 0 2rem;
+        }
+
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #f97316;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #374151;
+            font-weight: 500;
+            transition: color 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: #f97316;
+        }
+
+        /* Contenu principal */
+        .main-content {
+            max-width: 1280px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .cart-header {
+            margin-bottom: 2rem;
+        }
+
+        .cart-header h1 {
+            font-size: 1.8rem;
+            color: #111827;
+        }
+
+        /* Carte panier vide */
+        .empty-cart-card {
+            background-color: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            padding: 3rem 2rem;
+            text-align: center;
+            border: 1px solid #f3f4f6;
+        }
+
+        .empty-icon {
+            font-size: 5rem;
+            margin-bottom: 1rem;
+            opacity: 0.6;
+        }
+
+        .empty-cart-card h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+
+        .empty-message {
+            color: #6b7280;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .btn-shop {
+            display: inline-block;
+            background-color: #f97316;
+            color: white;
+            text-decoration: none;
+            padding: 0.75rem 1.8rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+            transition: background-color 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-shop:hover {
+            background-color: #ea580c;
+        }
+
+        /* Pied de page / réclamation en bas à droite */
+        .footer-bottom {
+            max-width: 1280px;
+            margin: 3rem auto 1.5rem;
+            padding: 0 2rem;
+            text-align: right;
+            font-size: 0.85rem;
+            color: #9ca3af;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 1.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 0 1rem;
+            }
+
+            .nav-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                gap: 1rem;
+                flex-wrap: wrap;
+            }
+
+            .main-content {
+                padding: 0 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🐾 PetfoodTN</div>
+            <div class="nav-links">
+                <a href="#">Produits</a>
+                <a href="#">Mes commandes</a>
+                <a href="#">Factures</a>
+                <a href="#">Mes avis</a>
+                <a href="#">Contact</a>
+                <a href="#">Réclamations</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="cart-header">
+            <h1>Mon Panier</h1>
+        </div>
+
+        <div class="empty-cart-card">
+            <div class="empty-icon">🛒</div>
+            <h2>Votre panier est vide</h2>
+            <p class="empty-message">Aucun article pour le moment. Ajoutez des produits à votre panier pour continuer.
+            </p>
+            <a href="#" class="btn-shop">Découvrir nos produits</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        PetfoodTN &nbsp;|&nbsp; Service client 24/7 &nbsp;|&nbsp; Livraison rapide
+    </div>
+
+</body>
+
+</html>

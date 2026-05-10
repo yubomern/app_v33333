@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "brainsync": {
+      "command": "node",
+      "args": [
+        "c:\\Users\\GHASSEN\\.vscode\\extensions\\dawoodahmad.brainsync-3.0.11\\dist\\mcp-server.js",
+        "--db",
+        "C:\\Users\\GHASSEN\\.brainsync\\backend-fev-2026\\state.dat"
+      ],
+      "type": "stdio",
+      "env": {
+        "BRAINSYNC_ENV_FILE": "C:\\Users\\GHASSEN\\.brainsync\\backend-fev-2026\\mcp-secret-env.json"
+      }
+    }
+  }
+}
